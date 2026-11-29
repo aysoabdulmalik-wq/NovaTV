@@ -1,0 +1,3 @@
+# Tested with Python 3.12.7
+# Optional but recommended: built-in MKV playback and MP4 downloads need ffmpeg.
+imageio-ffmpeg==0.8.2
